@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="forge-banner.svg" width="100%" alt="Cheng Yutianyang — 机械神教风格的个人铸造终端，C++ · Python · ROS 2 · Navigation" />
+<img src="forge-banner.svg?v=python-nav" width="100%" alt="Cheng Yutianyang — 机械神教风格的个人铸造终端，C++ · Python · ROS 2 · Navigation" />
 
 # The Machine Spirit Awaits ⚙️
 
-<img src="forge-transmission.svg" width="680" alt="Praise the Omnissiah · Awaken the machine spirit · C++ · Python · ROS 2" />
+<img src="forge-transmission.svg?v=python-nav" width="680" alt="Praise the Omnissiah · Awaken the machine spirit · C++ · Python · ROS 2" />
 
 **用 C++ 与 Python 探索机器人导航，在 ROS 2 工程、仿真与调试中持续学习。**
 
