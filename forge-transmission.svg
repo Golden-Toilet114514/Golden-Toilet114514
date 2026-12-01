@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="680" height="65" viewBox="0 0 680 65" role="img" aria-labelledby="title">
-<title id="title">Praise the Omnissiah — C++, ROS 2 and robotics</title>
+<title id="title">Praise the Omnissiah — C++, Python, ROS 2 and navigation</title>
 <style>
 .line {font:600 20px ui-monospace,Consolas,monospace;text-anchor:middle;fill:#b68a46;animation:signal 12s infinite;opacity:0}
 .second {animation-delay:4s}.third {animation-delay:8s}
@@ -8,5 +8,5 @@
 </style>
 <text class="line first" x="340" y="37">&gt; Praise the Omnissiah _</text>
 <text class="line second" x="340" y="37">&gt; Awaken the machine spirit _</text>
-<text class="line third" x="340" y="37">&gt; C++ · ROS 2 · Robotics _</text>
+<text class="line third" x="340" y="37">&gt; C++ · Python · ROS 2 _</text>
 </svg>
