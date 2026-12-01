@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="280" viewBox="0 0 1100 280" role="img" aria-labelledby="title desc">
+<title id="title">Cheng Yutianyang — Forge Terminal</title>
+<desc id="desc">A Warhammer 40,000 Mechanicus inspired red and gold terminal banner with an original cog and circuit motif.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1c1419"/><stop offset="1" stop-color="#090d13"/></linearGradient>
+ <linearGradient id="red"><stop stop-color="#951f32"/><stop offset="1" stop-color="#411923"/></linearGradient>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#c5a36b" stroke-opacity=".045"/></pattern>
+</defs>
+<rect width="1100" height="280" rx="12" fill="url(#bg)"/>
+<rect width="1100" height="280" rx="12" fill="url(#grid)"/>
+<path d="M0 0H16V280H0Z" fill="#9b293a"/>
+<path d="M39 35H1060M39 245H1060" stroke="#c8a76a" stroke-opacity=".4"/>
+<path d="M745 36V244" stroke="#c8a76a" stroke-opacity=".18"/>
+<path d="M762 58H790L810 78H850M762 222H790L810 202H850" fill="none" stroke="#9b293a" stroke-width="2"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+ <text x="48" y="65" fill="#c8a76a" font-size="12" letter-spacing="3">NOOSPHERIC LINK / PERSONAL FORGE</text>
+ <text x="45" y="122" fill="#f1e8d7" font-size="35" font-weight="700" letter-spacing="1">CHENG YUTIANYANG</text>
+ <text x="48" y="154" fill="#bdaea6" font-size="15">C++ / ROS 2 / ROBOTICS</text>
+ <rect x="48" y="181" width="255" height="31" rx="3" fill="url(#red)"/>
+ <text x="63" y="201" fill="#f1e8d7" font-size="11" letter-spacing="1.3">PRAISE THE OMNISSIAH</text>
+ <text x="48" y="265" fill="#a68e71" font-size="10" letter-spacing="1.4">REPRODUCE / DIAGNOSE / REPAIR / VERIFY</text>
+ <text x="1060" y="265" text-anchor="end" fill="#a68e71" font-size="10" letter-spacing="1.4">THE MACHINE SPIRIT ENDURES</text>
+</g>
+<polygon points="1017.00,141.00 1028.80,147.15 1028.20,153.27 1027.19,159.34 1025.80,165.33 1012.65,167.36 1010.76,172.38 1008.54,177.27 1006.01,182.00 1013.16,193.22 1009.58,198.22 1005.67,202.98 1001.47,207.47 989.07,202.65 984.92,206.05 980.56,209.18 976.00,212.01 976.58,225.31 970.97,227.84 965.22,230.01 959.33,231.80 951.00,221.42 945.70,222.30 940.36,222.82 935.00,223.00 928.85,234.80 922.73,234.20 916.66,233.19 910.67,231.80 908.64,218.65 903.62,216.76 898.73,214.54 894.00,212.01 882.78,219.16 877.78,215.58 873.02,211.67 868.53,207.47 873.35,195.07 869.95,190.92 866.82,186.56 863.99,182.00 850.69,182.58 848.16,176.97 845.99,171.22 844.20,165.33 854.58,157.00 853.70,151.70 853.18,146.36 853.00,141.00 841.20,134.85 841.80,128.73 842.81,122.66 844.20,116.67 857.35,114.64 859.24,109.62 861.46,104.73 863.99,100.00 856.84,88.78 860.42,83.78 864.33,79.02 868.53,74.53 880.93,79.35 885.08,75.95 889.44,72.82 894.00,69.99 893.42,56.69 899.03,54.16 904.78,51.99 910.67,50.20 919.00,60.58 924.30,59.70 929.64,59.18 935.00,59.00 941.15,47.20 947.27,47.80 953.34,48.81 959.33,50.20 961.36,63.35 966.38,65.24 971.27,67.46 976.00,69.99 987.22,62.84 992.22,66.42 996.98,70.33 1001.47,74.53 996.65,86.93 1000.05,91.08 1003.18,95.44 1006.01,100.00 1019.31,99.42 1021.84,105.03 1024.01,110.78 1025.80,116.67 1015.42,125.00 1016.30,130.30 1016.82,135.64" fill="#c8a76a" opacity=".75"/>
+<circle cx="935" cy="141" r="68" fill="#101016" stroke="#c8a76a" stroke-width="2"/>
+<path d="M935 73A68 68 0 0 0 935 209Z" fill="#742332"/>
+<g fill="none" stroke="#ddc393" stroke-width="3">
+ <path d="M922 97H944L960 113V149L945 166H926L910 150V113Z"/>
+ <path d="M920 166V181M929 166V186M939 166V186M948 166V181M935 99V127M915 139H925M945 139H955"/>
+ <path d="M905 119H890M905 151H891M965 119H979M965 151H979"/>
+</g>
+<circle cx="922" cy="129" r="4" fill="#efdebd"/>
+<circle cx="949" cy="129" r="4" fill="#efdebd"/>
+<path d="M935 143L930 153H940Z" fill="#ddc393"/>
+</svg>
